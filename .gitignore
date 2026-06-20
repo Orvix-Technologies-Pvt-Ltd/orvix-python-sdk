@@ -1,0 +1,14 @@
+# Environment / credentials — NEVER commit these
+.env
+*.env.local
+
+# Python build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+*.pth
+instruments_all.csv
